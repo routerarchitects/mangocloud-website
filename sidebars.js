@@ -47,6 +47,17 @@ const sidebars = {
         'releases/version_1.0.0/artifacts',
        ],
       },
+    {
+      type: 'category',
+      label: 'Version 1.0.1',
+      items: [
+        'releases/version_1.0.1/mangocloud-deployment',
+        'releases/version_1.0.1/features',
+        'releases/version_1.0.1/improvements',
+        'releases/version_1.0.1/known-issues',
+        'releases/version_1.0.1/artifacts',
+       ],
+      },
     ],
   },
     {
